@@ -12,6 +12,7 @@ I enjoy transforming ideas into practical digital solutions using modern technol
 
 - Frontend Web Development
 - Responsive Website Development
+- Automation
 - Data Analysis and Visualization
 - Software Development
 
